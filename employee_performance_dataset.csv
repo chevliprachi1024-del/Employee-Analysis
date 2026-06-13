@@ -1,0 +1,551 @@
+Employee_ID,Age,Gender,Education_Level,Department,Job_Level,City,Years_of_Experience,Tenure_Years,Annual_Salary_USD,Bonus_Percentage,Performance_Rating,Training_Hours_Per_Year,Job_Satisfaction_Score,Projects_Completed,Absent_Days_Per_Year,Attrition_Risk,Join_Date
+EMP0001,38,Male,Bachelor's,Finance,Senior,Hyderabad,14,7.7,99786,4.3,Meets Expectations,23,4.7,1,13,Medium,2018-10-03
+EMP0002,31,Female,High School,HR,Mid,Bengaluru,7,4.1,47014,9.9,Exceeds Expectations,35,5.7,1,5,Low,2022-04-24
+EMP0003,41,Female,Bachelor's,Engineering,Manager,Hyderabad,18,12.4,129579,10.7,Exceeds Expectations,27,6.8,5,1,High,2014-01-06
+EMP0004,37,Male,Bachelor's,Operations,Senior,Chennai,13,10.9,73140,18.0,Outstanding,50,6.1,5,0,Low,2015-07-06
+EMP0005,41,Male,Master's,Engineering,Director,Chennai,18,9.3,184693,17.8,Outstanding,45,7.0,5,0,Medium,2017-03-05
+EMP0006,44,Male,Bachelor's,Product,Manager,Pune,19,12.1,154976,17.6,Outstanding,46,4.1,8,3,Low,2014-05-19
+EMP0007,25,Male,High School,Sales,Junior,Hyderabad,1,0.7,35922,18.6,Outstanding,56,6.4,3,3,Low,2025-10-02
+EMP0008,27,Female,Bachelor's,Marketing,Junior,Pune,3,2.8,38421,4.1,Meets Expectations,18,6.0,4,0,High,2023-08-28
+EMP0009,26,Female,Bachelor's,Finance,Junior,Hyderabad,2,1.4,49894,4.5,Meets Expectations,15,7.2,1,0,High,2025-01-25
+EMP0010,41,Female,Master's,Finance,Lead,Mumbai,17,9.4,112509,1.6,Needs Improvement,11,6.4,5,5,Medium,2017-01-14
+EMP0011,42,Male,PhD,Sales,Lead,Pune,18,17.5,89837,10.8,Exceeds Expectations,40,4.4,9,5,High,2008-12-22
+EMP0012,41,Male,Bachelor's,Finance,Manager,Chennai,18,16.2,141196,10.8,Exceeds Expectations,47,7.0,6,10,Medium,2010-03-24
+EMP0013,29,Non-binary,Bachelor's,Sales,Mid,Ahmedabad,7,5.4,56624,1.5,Needs Improvement,12,5.2,5,2,Medium,2021-01-31
+EMP0014,33,Female,Bachelor's,Finance,Mid,Bengaluru,8,6.8,76200,10.9,Exceeds Expectations,41,3.5,2,6,High,2019-08-23
+EMP0015,34,Female,PhD,Sales,Lead,Bengaluru,12,6.2,81806,10.4,Exceeds Expectations,26,6.4,8,6,Low,2020-04-03
+EMP0016,23,Male,Bachelor's,Finance,Junior,Ahmedabad,1,0.6,48896,2.3,Needs Improvement,24,7.6,5,1,High,2025-10-31
+EMP0017,39,Non-binary,Master's,Operations,Manager,Bengaluru,14,11.9,116775,9.4,Exceeds Expectations,57,6.5,5,0,Medium,2014-08-03
+EMP0018,41,Male,Master's,Finance,Manager,Mumbai,18,10.6,133321,10.9,Exceeds Expectations,45,4.7,9,1,Low,2015-11-21
+EMP0019,31,Non-binary,Master's,Sales,Mid,Hyderabad,9,5.5,51799,19.0,Outstanding,47,9.3,1,6,Medium,2020-12-04
+EMP0020,35,Male,High School,Engineering,Senior,Delhi,12,8.0,109293,10.8,Exceeds Expectations,42,7.7,4,10,Medium,2018-06-03
+EMP0021,37,Female,Bachelor's,Sales,Manager,Hyderabad,12,8.2,111834,18.0,Outstanding,57,7.8,4,12,Medium,2018-03-22
+EMP0022,26,Male,Master's,Operations,Mid,Pune,2,1.2,59762,10.3,Exceeds Expectations,45,5.1,1,9,Low,2025-03-19
+EMP0023,38,Male,Bachelor's,Sales,Manager,Hyderabad,16,10.0,105389,2.0,Needs Improvement,22,9.9,6,5,High,2016-06-14
+EMP0024,35,Male,High School,Engineering,Senior,Pune,10,7.9,103905,5.4,Meets Expectations,25,8.7,5,0,Low,2018-07-28
+EMP0025,26,Male,PhD,Sales,Junior,Ahmedabad,1,0.9,38268,5.1,Meets Expectations,28,7.4,2,3,Low,2025-07-30
+EMP0026,37,Male,Master's,Marketing,Lead,Pune,13,9.0,104901,9.3,Exceeds Expectations,36,7.7,7,3,Medium,2017-06-14
+EMP0027,40,Non-binary,High School,Finance,Manager,Kolkata,17,10.7,144438,18.7,Outstanding,55,4.8,3,10,Low,2015-10-18
+EMP0028,25,Female,Bachelor's,Engineering,Junior,Delhi,3,2.7,54626,5.8,Meets Expectations,13,5.1,3,6,High,2023-09-27
+EMP0029,39,Female,Bachelor's,Marketing,Manager,Mumbai,17,8.9,107029,10.3,Exceeds Expectations,70,6.3,2,2,Low,2017-07-10
+EMP0030,51,Female,Bachelor's,Engineering,Manager,Kolkata,27,21.5,141519,4.3,Meets Expectations,10,7.0,8,3,Low,2004-12-27
+EMP0031,47,Male,PhD,Engineering,Director,Chennai,22,13.1,204946,17.3,Outstanding,56,8.3,9,4,Low,2013-04-27
+EMP0032,29,Female,Master's,Operations,Junior,Ahmedabad,4,3.6,44463,4.2,Meets Expectations,8,6.8,1,3,High,2022-11-11
+EMP0033,39,Female,Master's,HR,Lead,Mumbai,17,10.5,75848,10.0,Exceeds Expectations,46,6.3,6,8,High,2015-12-02
+EMP0034,39,Male,Bachelor's,HR,Senior,Delhi,14,8.7,70963,1.0,Needs Improvement,5,9.3,4,10,High,2017-09-21
+EMP0035,33,Female,Bachelor's,Marketing,Lead,Mumbai,10,7.3,101056,5.9,Meets Expectations,39,5.7,5,9,Medium,2019-02-17
+EMP0036,36,Female,Bachelor's,HR,Senior,Pune,11,8.3,63816,4.3,Meets Expectations,36,4.3,7,6,Medium,2018-03-10
+EMP0037,36,Male,Master's,Sales,Senior,Bengaluru,14,11.7,79702,10.6,Exceeds Expectations,35,8.3,3,7,Low,2014-09-19
+EMP0038,36,Female,Bachelor's,Engineering,Manager,Delhi,12,11.4,155081,17.1,Outstanding,58,6.3,4,6,High,2015-01-10
+EMP0039,42,Male,Master's,Sales,Manager,Chennai,19,16.1,101169,17.1,Outstanding,51,6.5,7,0,Medium,2010-05-18
+EMP0040,33,Female,Bachelor's,Engineering,Manager,Bengaluru,11,9.6,151149,5.6,Meets Expectations,18,5.7,3,0,Low,2016-10-29
+EMP0041,39,Female,Bachelor's,Engineering,Manager,Hyderabad,17,10.5,135050,5.0,Meets Expectations,23,8.2,7,8,Low,2015-12-07
+EMP0042,22,Male,PhD,Sales,Junior,Mumbai,0,0.5,37114,5.9,Meets Expectations,23,7.8,2,6,Low,2025-12-13
+EMP0043,50,Male,Master's,Sales,Lead,Chennai,28,17.0,80813,5.9,Meets Expectations,33,8.2,9,13,Medium,2009-06-25
+EMP0044,38,Male,PhD,HR,Manager,Delhi,16,8.7,103967,18.6,Outstanding,48,6.9,6,3,Medium,2017-10-13
+EMP0045,31,Male,Bachelor's,Engineering,Senior,Mumbai,9,8.5,95847,5.2,Meets Expectations,26,8.1,6,5,Low,2017-12-29
+EMP0046,33,Female,Master's,Engineering,Senior,Kolkata,8,7.6,98744,9.0,Exceeds Expectations,23,8.9,3,4,Medium,2018-10-30
+EMP0047,29,Male,Master's,Sales,Mid,Delhi,4,3.4,57939,2.0,Needs Improvement,14,7.3,2,7,High,2023-02-02
+EMP0048,23,Female,Master's,Sales,Junior,Hyderabad,1,0.5,41338,5.0,Meets Expectations,26,6.5,3,6,Medium,2025-11-30
+EMP0049,46,Female,Master's,Engineering,Lead,Hyderabad,22,19.1,131899,17.2,Outstanding,62,5.2,5,11,Low,2007-05-10
+EMP0050,30,Female,Bachelor's,Customer Support,Mid,Hyderabad,8,5.4,42996,5.9,Meets Expectations,23,4.5,3,1,Low,2021-01-15
+EMP0051,22,Male,Bachelor's,Operations,Junior,Pune,0,0.5,41434,18.2,Outstanding,57,5.5,2,3,Low,2025-12-13
+EMP0052,40,Male,PhD,Product,Lead,Chennai,18,17.9,125907,9.8,Exceeds Expectations,49,5.8,3,6,Low,2008-07-29
+EMP0053,34,Male,PhD,Operations,Senior,Bengaluru,10,8.7,72566,10.5,Exceeds Expectations,49,7.0,6,12,Low,2017-09-15
+EMP0054,41,Male,PhD,Operations,Manager,Hyderabad,18,10.2,117906,4.5,Meets Expectations,22,4.1,7,5,Medium,2016-04-17
+EMP0055,43,Male,Master's,Sales,Manager,Chennai,18,13.3,99665,10.6,Exceeds Expectations,52,6.5,4,3,Low,2013-03-04
+EMP0056,42,Female,Bachelor's,Operations,Manager,Kolkata,17,9.6,111543,17.4,Outstanding,53,8.0,7,10,Medium,2016-10-25
+EMP0057,43,Female,High School,Sales,Lead,Chennai,20,15.5,88964,9.6,Exceeds Expectations,25,6.9,7,3,Medium,2010-12-26
+EMP0058,34,Male,Master's,Sales,Manager,Ahmedabad,11,6.9,112073,18.0,Outstanding,54,7.7,5,6,Medium,2019-07-15
+EMP0059,43,Male,Master's,Finance,Lead,Pune,18,14.3,108451,17.4,Outstanding,43,3.2,9,13,Medium,2012-03-13
+EMP0060,28,Female,Bachelor's,Sales,Junior,Mumbai,3,2.5,37311,9.1,Exceeds Expectations,39,7.9,2,3,Medium,2023-12-14
+EMP0061,30,Male,Master's,Engineering,Senior,Hyderabad,8,5.4,91769,4.2,Meets Expectations,18,9.0,3,14,Low,2021-01-11
+EMP0062,25,Female,Master's,Engineering,Junior,Bengaluru,1,0.9,53842,9.7,Exceeds Expectations,46,5.6,2,2,Low,2025-07-29
+EMP0063,53,Female,Bachelor's,Customer Support,Director,Hyderabad,29,16.6,113203,5.7,Meets Expectations,22,6.1,6,5,Low,2009-10-26
+EMP0064,28,Female,Bachelor's,Marketing,Mid,Pune,4,3.1,60385,17.8,Outstanding,53,5.1,1,1,Medium,2023-05-22
+EMP0065,29,Male,Master's,Operations,Mid,Ahmedabad,4,2.7,54905,10.2,Exceeds Expectations,31,6.0,2,0,Low,2023-09-28
+EMP0066,52,Male,Master's,Sales,Manager,Ahmedabad,29,16.3,106314,10.3,Exceeds Expectations,36,8.9,3,1,Low,2010-02-10
+EMP0067,22,Male,Bachelor's,Sales,Junior,Bengaluru,0,0.5,37193,4.0,Meets Expectations,32,5.6,4,0,Low,2025-12-13
+EMP0068,36,Female,High School,Operations,Senior,Kolkata,13,12.5,74508,9.6,Exceeds Expectations,44,5.0,9,13,Low,2013-12-01
+EMP0069,29,Male,Master's,Customer Support,Senior,Mumbai,6,4.6,63313,9.2,Exceeds Expectations,44,7.5,7,1,Low,2021-11-11
+EMP0070,41,Male,Master's,Engineering,Manager,Kolkata,18,9.5,132649,17.1,Outstanding,77,4.1,5,1,Medium,2016-12-27
+EMP0071,30,Male,Bachelor's,Customer Support,Mid,Ahmedabad,8,6.4,40524,5.7,Meets Expectations,31,6.4,2,0,Medium,2020-01-12
+EMP0072,36,Male,Bachelor's,Marketing,Manager,Delhi,11,10.7,124602,10.7,Exceeds Expectations,42,5.6,9,6,High,2015-10-18
+EMP0073,37,Female,High School,Finance,Senior,Kolkata,14,8.6,100161,9.6,Exceeds Expectations,36,5.8,7,6,Low,2017-10-21
+EMP0074,36,Male,Bachelor's,Sales,Senior,Kolkata,13,9.0,72652,18.5,Outstanding,52,8.5,5,0,Low,2017-07-04
+EMP0075,22,Male,Master's,Customer Support,Junior,Mumbai,0,0.5,30816,17.7,Outstanding,55,5.4,1,5,Low,2025-12-13
+EMP0076,46,Female,Master's,Finance,Director,Mumbai,22,17.8,169221,5.6,Meets Expectations,27,5.9,6,8,Low,2008-08-22
+EMP0077,31,Male,Master's,Engineering,Senior,Hyderabad,9,7.7,106891,4.2,Meets Expectations,18,6.0,9,3,Low,2018-09-28
+EMP0078,34,Non-binary,Master's,Finance,Manager,Delhi,12,6.9,122642,5.4,Meets Expectations,35,5.8,4,8,Low,2019-07-22
+EMP0079,46,Female,PhD,Sales,Director,Kolkata,21,20.6,143444,4.8,Meets Expectations,33,8.3,3,6,Low,2005-11-22
+EMP0080,29,Male,Master's,Customer Support,Senior,Chennai,6,4.5,66184,10.7,Exceeds Expectations,42,4.8,6,4,Low,2021-12-08
+EMP0081,35,Female,Bachelor's,Product,Lead,Kolkata,10,5.3,135426,1.3,Needs Improvement,20,5.6,5,10,High,2021-02-09
+EMP0082,31,Male,Bachelor's,Engineering,Senior,Kolkata,6,4.2,93649,10.6,Exceeds Expectations,60,7.3,5,4,Medium,2022-04-04
+EMP0083,41,Male,Master's,Operations,Manager,Chennai,17,16.3,119522,18.8,Outstanding,36,4.2,5,0,Medium,2010-02-25
+EMP0084,35,Female,Bachelor's,Marketing,Manager,Pune,12,11.5,106621,18.3,Outstanding,33,6.4,2,9,Low,2014-12-20
+EMP0085,32,Male,Bachelor's,Customer Support,Mid,Kolkata,7,4.6,45315,10.6,Exceeds Expectations,31,5.6,1,1,Low,2021-11-13
+EMP0086,22,Male,Bachelor's,Marketing,Junior,Chennai,0,0.5,39523,18.0,Outstanding,75,4.8,5,3,Medium,2025-12-13
+EMP0087,22,Male,PhD,Sales,Junior,Bengaluru,0,0.5,40543,5.8,Meets Expectations,15,6.1,1,2,Low,2025-12-13
+EMP0088,42,Male,Bachelor's,HR,Manager,Ahmedabad,19,9.8,96996,2.3,Needs Improvement,22,8.4,4,2,Medium,2016-09-12
+EMP0089,30,Male,Master's,Marketing,Senior,Pune,8,8.0,81918,10.9,Exceeds Expectations,43,7.8,8,7,Low,2018-07-02
+EMP0090,38,Male,Master's,Operations,Senior,Chennai,13,12.3,80932,4.8,Meets Expectations,19,5.1,3,6,Medium,2014-02-17
+EMP0091,25,Female,PhD,Sales,Junior,Delhi,2,1.4,37445,10.9,Exceeds Expectations,33,8.3,2,2,Low,2025-02-01
+EMP0092,38,Female,Bachelor's,Finance,Manager,Bengaluru,13,12.3,123427,9.0,Exceeds Expectations,39,8.2,8,3,Low,2014-02-22
+EMP0093,37,Female,Bachelor's,Sales,Director,Mumbai,15,10.7,134820,10.6,Exceeds Expectations,26,7.4,8,0,Medium,2015-10-18
+EMP0094,44,Female,Bachelor's,Engineering,Manager,Mumbai,19,14.8,131605,9.4,Exceeds Expectations,26,7.3,6,9,Low,2011-09-11
+EMP0095,47,Male,PhD,Engineering,Lead,Ahmedabad,25,17.6,119862,4.7,Meets Expectations,37,8.3,5,6,Low,2008-11-27
+EMP0096,46,Female,Bachelor's,HR,Lead,Chennai,23,14.3,87160,4.7,Meets Expectations,26,5.4,4,0,Medium,2012-02-20
+EMP0097,27,Female,Master's,Marketing,Mid,Kolkata,3,1.7,65391,5.1,Meets Expectations,33,7.3,1,4,High,2024-09-30
+EMP0098,34,Male,Master's,Product,Manager,Bengaluru,10,8.0,154890,4.2,Meets Expectations,24,5.5,4,9,Low,2018-06-21
+EMP0099,36,Male,Bachelor's,Finance,Senior,Bengaluru,14,7.5,98373,5.6,Meets Expectations,22,5.1,5,14,Medium,2018-12-03
+EMP0100,29,Male,Bachelor's,Marketing,Senior,Chennai,7,4.1,75116,10.5,Exceeds Expectations,39,7.4,6,9,Medium,2022-04-21
+EMP0101,39,Female,Master's,Product,Manager,Hyderabad,16,8.4,156171,10.2,Exceeds Expectations,48,8.5,5,9,Low,2018-01-16
+EMP0102,35,Female,High School,Product,Manager,Delhi,13,6.7,142289,10.8,Exceeds Expectations,46,6.7,8,0,Medium,2019-09-25
+EMP0103,44,Male,Bachelor's,Product,Manager,Chennai,20,16.5,150636,18.0,Outstanding,54,9.8,7,6,Low,2009-12-16
+EMP0104,22,Male,High School,Marketing,Junior,Kolkata,0,0.5,43648,10.6,Exceeds Expectations,50,5.2,1,6,Medium,2025-12-13
+EMP0105,43,Male,Master's,Engineering,Director,Mumbai,18,13.2,184755,10.9,Exceeds Expectations,28,6.2,5,8,Low,2013-04-20
+EMP0106,25,Female,Bachelor's,Engineering,Junior,Ahmedabad,1,0.7,57728,18.7,Outstanding,64,5.5,2,14,Low,2025-10-01
+EMP0107,22,Female,Bachelor's,Finance,Junior,Bengaluru,0,0.5,51276,10.2,Exceeds Expectations,25,6.5,3,4,Low,2025-12-13
+EMP0108,40,Male,Bachelor's,Sales,Manager,Kolkata,15,10.4,94423,10.9,Exceeds Expectations,39,6.9,7,0,High,2016-01-28
+EMP0109,42,Female,Bachelor's,Customer Support,Lead,Pune,19,13.3,73451,5.7,Meets Expectations,23,6.4,5,5,Medium,2013-02-22
+EMP0110,39,Female,High School,Customer Support,Manager,Ahmedabad,16,9.5,80894,4.1,Meets Expectations,20,5.6,8,2,Low,2016-12-18
+EMP0111,32,Female,Master's,Operations,Mid,Hyderabad,9,7.9,57897,4.8,Meets Expectations,15,9.9,2,2,Low,2018-08-04
+EMP0112,44,Male,High School,Customer Support,Manager,Hyderabad,20,16.6,79164,9.8,Exceeds Expectations,42,7.0,6,1,Low,2009-11-28
+EMP0113,23,Male,Master's,Marketing,Junior,Bengaluru,1,0.6,38209,10.1,Exceeds Expectations,34,7.3,4,5,Low,2025-11-23
+EMP0114,35,Male,Master's,Customer Support,Lead,Chennai,10,9.4,74563,10.7,Exceeds Expectations,26,7.2,8,7,Low,2017-01-23
+EMP0115,38,Male,Bachelor's,Marketing,Manager,Delhi,14,13.2,108042,10.8,Exceeds Expectations,45,5.1,5,7,Medium,2013-04-15
+EMP0116,39,Female,Bachelor's,Marketing,Lead,Mumbai,16,9.3,88874,5.0,Meets Expectations,34,5.3,6,6,Medium,2017-03-03
+EMP0117,36,Male,Bachelor's,Product,Senior,Ahmedabad,14,9.0,99702,10.7,Exceeds Expectations,40,6.2,5,5,Medium,2017-06-22
+EMP0118,32,Male,Bachelor's,Marketing,Senior,Hyderabad,7,3.7,83148,4.1,Meets Expectations,26,7.1,3,9,Medium,2022-09-18
+EMP0119,22,Female,Master's,Engineering,Junior,Kolkata,0,0.5,48034,4.1,Meets Expectations,32,5.6,1,12,Medium,2025-12-13
+EMP0120,46,Non-binary,Bachelor's,Customer Support,Lead,Mumbai,24,20.2,69459,19.0,Outstanding,67,6.4,5,0,Low,2006-04-07
+EMP0121,23,Female,High School,Engineering,Junior,Ahmedabad,0,0.5,52783,1.3,Needs Improvement,5,5.7,1,8,Medium,2025-12-13
+EMP0122,40,Non-binary,High School,Customer Support,Manager,Chennai,16,15.5,93209,9.8,Exceeds Expectations,38,4.8,3,12,Medium,2010-11-29
+EMP0123,42,Female,Master's,Customer Support,Director,Kolkata,18,15.4,118031,10.1,Exceeds Expectations,38,7.0,3,3,High,2011-01-10
+EMP0124,55,Female,Master's,Marketing,Manager,Hyderabad,30,26.6,106829,18.3,Outstanding,57,7.2,7,6,High,1999-11-27
+EMP0125,36,Male,High School,Operations,Lead,Bengaluru,13,10.1,92096,10.3,Exceeds Expectations,45,4.4,4,7,High,2016-04-29
+EMP0126,31,Female,Bachelor's,Engineering,Senior,Pune,9,6.5,96572,5.2,Meets Expectations,19,8.0,1,3,Low,2019-11-27
+EMP0127,43,Male,Bachelor's,Operations,Manager,Kolkata,21,18.4,120176,5.0,Meets Expectations,16,6.9,5,6,High,2008-02-05
+EMP0128,35,Male,Bachelor's,Engineering,Lead,Chennai,10,6.6,124859,17.7,Outstanding,53,6.5,6,1,Low,2019-10-28
+EMP0129,26,Female,High School,Sales,Mid,Pune,2,1.0,51709,4.2,Meets Expectations,22,7.9,3,7,High,2025-05-29
+EMP0130,36,Male,Bachelor's,Operations,Manager,Kolkata,12,11.2,99876,4.7,Meets Expectations,39,7.0,7,8,Low,2015-03-26
+EMP0131,35,Male,Master's,Sales,Manager,Mumbai,12,7.0,110432,10.2,Exceeds Expectations,47,5.6,9,4,Low,2019-06-21
+EMP0132,31,Female,Master's,HR,Senior,Mumbai,6,5.9,65420,10.6,Exceeds Expectations,37,7.1,4,0,Medium,2020-07-11
+EMP0133,34,Female,Bachelor's,Product,Senior,Pune,11,8.5,97650,4.8,Meets Expectations,42,4.5,4,9,Low,2017-12-21
+EMP0134,34,Female,Master's,Operations,Lead,Delhi,12,10.4,84860,17.7,Outstanding,63,6.3,9,3,Medium,2016-02-04
+EMP0135,22,Male,Bachelor's,Sales,Junior,Delhi,0,0.5,37695,1.8,Needs Improvement,31,8.8,1,11,Medium,2025-12-13
+EMP0136,24,Male,Bachelor's,Operations,Junior,Pune,1,0.9,41668,10.0,Exceeds Expectations,34,7.1,2,6,High,2025-08-04
+EMP0137,39,Male,Master's,Customer Support,Director,Ahmedabad,15,8.2,114590,9.8,Exceeds Expectations,37,9.2,3,8,Medium,2018-03-29
+EMP0138,43,Male,High School,Customer Support,Director,Hyderabad,19,10.7,116026,17.5,Outstanding,63,5.4,6,4,High,2015-09-18
+EMP0139,22,Female,Bachelor's,Product,Junior,Kolkata,0,0.5,52032,1.8,Needs Improvement,17,9.8,1,0,High,2025-12-13
+EMP0140,24,Female,Master's,Marketing,Junior,Kolkata,0,0.5,43985,10.7,Exceeds Expectations,37,9.6,4,6,Medium,2025-12-13
+EMP0141,32,Male,High School,Engineering,Senior,Pune,9,4.7,111105,4.4,Meets Expectations,23,6.0,3,3,Low,2021-09-20
+EMP0142,40,Female,Bachelor's,Customer Support,Lead,Kolkata,16,9.2,69352,1.9,Needs Improvement,10,6.5,6,8,Low,2017-04-08
+EMP0143,22,Male,Bachelor's,Product,Junior,Delhi,0,0.5,56361,4.5,Meets Expectations,48,5.4,1,7,Low,2025-12-13
+EMP0144,38,Female,Bachelor's,Product,Manager,Delhi,14,13.6,142185,10.2,Exceeds Expectations,46,7.2,10,4,Medium,2012-11-05
+EMP0145,36,Female,Bachelor's,Finance,Senior,Pune,11,10.0,87187,4.7,Meets Expectations,33,7.4,7,5,Low,2016-05-29
+EMP0146,49,Non-binary,Bachelor's,Sales,Lead,Pune,26,23.2,96789,5.8,Meets Expectations,33,6.1,6,11,High,2003-04-18
+EMP0147,22,Female,High School,Product,Junior,Hyderabad,0,0.5,55307,9.7,Exceeds Expectations,32,7.7,4,3,Medium,2025-12-13
+EMP0148,24,Female,Bachelor's,Engineering,Mid,Delhi,2,1.4,72996,4.7,Meets Expectations,37,5.2,2,0,Medium,2025-01-23
+EMP0149,48,Female,Master's,HR,Manager,Hyderabad,25,24.4,103924,4.5,Meets Expectations,33,10.0,6,5,Medium,2002-01-27
+EMP0150,25,Female,Bachelor's,Engineering,Junior,Delhi,0,0.5,53633,9.5,Exceeds Expectations,45,7.4,3,8,Medium,2025-12-13
+EMP0151,33,Female,Bachelor's,Engineering,Manager,Pune,10,8.4,132990,5.2,Meets Expectations,29,7.2,6,14,Low,2018-02-08
+EMP0152,41,Male,Master's,Engineering,Manager,Bengaluru,18,12.7,145644,10.4,Exceeds Expectations,32,7.9,5,4,Medium,2013-09-26
+EMP0153,35,Male,Bachelor's,HR,Manager,Mumbai,11,10.5,94754,18.6,Outstanding,44,5.6,4,7,Medium,2015-11-29
+EMP0154,33,Female,High School,Sales,Senior,Ahmedabad,8,6.4,67469,4.5,Meets Expectations,28,6.7,6,5,Low,2020-01-18
+EMP0155,38,Male,Master's,Operations,Manager,Pune,15,11.7,107131,5.5,Meets Expectations,14,6.8,4,6,Low,2014-10-13
+EMP0156,26,Female,Bachelor's,Finance,Junior,Chennai,1,0.8,48252,9.3,Exceeds Expectations,34,6.9,1,13,Medium,2025-08-21
+EMP0157,40,Female,Master's,Engineering,Manager,Hyderabad,16,9.8,143507,17.5,Outstanding,58,5.7,7,1,Low,2016-08-12
+EMP0158,25,Male,Master's,Customer Support,Mid,Pune,3,1.7,45850,9.9,Exceeds Expectations,42,6.5,5,1,Low,2024-09-29
+EMP0159,42,Female,High School,Engineering,Lead,Bengaluru,18,12.0,116186,1.5,Needs Improvement,23,7.1,6,9,High,2014-06-04
+EMP0160,37,Female,Bachelor's,Customer Support,Manager,Pune,15,9.2,92240,10.0,Exceeds Expectations,35,5.0,5,2,High,2017-04-04
+EMP0161,36,Male,PhD,Product,Manager,Mumbai,13,9.5,154821,11.0,Exceeds Expectations,27,4.9,3,7,Low,2016-12-26
+EMP0162,24,Male,Master's,HR,Junior,Hyderabad,0,0.5,36146,9.4,Exceeds Expectations,40,5.5,1,7,Low,2025-12-13
+EMP0163,27,Male,Bachelor's,HR,Senior,Hyderabad,5,3.5,74718,10.3,Exceeds Expectations,40,6.5,4,6,High,2022-12-30
+EMP0164,41,Female,Master's,Customer Support,Manager,Mumbai,16,9.0,87613,10.4,Exceeds Expectations,41,6.0,7,7,Medium,2017-06-08
+EMP0165,28,Male,Master's,Engineering,Mid,Pune,6,5.5,72694,5.7,Meets Expectations,14,6.6,3,0,Low,2020-12-23
+EMP0166,34,Male,Master's,Finance,Senior,Mumbai,11,10.2,102426,9.8,Exceeds Expectations,42,6.5,5,5,Low,2016-04-10
+EMP0167,39,Male,Bachelor's,Marketing,Manager,Pune,14,13.7,121267,10.2,Exceeds Expectations,44,5.8,7,2,Low,2012-10-04
+EMP0168,35,Male,Master's,Engineering,Senior,Bengaluru,13,10.4,108580,10.0,Exceeds Expectations,39,7.7,7,2,Low,2016-01-07
+EMP0169,26,Male,Master's,Marketing,Mid,Bengaluru,4,2.5,55461,5.9,Meets Expectations,22,7.9,3,0,Medium,2023-12-27
+EMP0170,27,Female,Bachelor's,Finance,Mid,Hyderabad,2,1.2,69153,9.3,Exceeds Expectations,42,5.3,4,11,Low,2025-03-27
+EMP0171,29,Male,Bachelor's,Sales,Mid,Chennai,5,3.6,57796,4.4,Meets Expectations,24,4.3,1,8,Low,2022-11-16
+EMP0172,41,Male,Bachelor's,Marketing,Manager,Hyderabad,16,14.5,104020,18.2,Outstanding,56,6.5,7,0,Medium,2011-12-13
+EMP0173,22,Female,High School,Engineering,Junior,Mumbai,0,0.5,55566,9.4,Exceeds Expectations,47,9.1,1,0,Low,2025-12-13
+EMP0174,56,Male,Bachelor's,Sales,Lead,Kolkata,34,25.2,92739,5.1,Meets Expectations,24,6.2,6,2,High,2001-04-14
+EMP0175,27,Female,Bachelor's,Engineering,Junior,Pune,2,1.1,54033,10.6,Exceeds Expectations,39,3.9,4,4,Medium,2025-04-20
+EMP0176,25,Female,Bachelor's,Finance,Mid,Chennai,3,2.8,68522,4.9,Meets Expectations,36,6.2,1,9,Medium,2023-08-13
+EMP0177,40,Female,Bachelor's,Engineering,Director,Hyderabad,17,12.7,178239,9.5,Exceeds Expectations,36,7.4,4,7,Medium,2013-09-30
+EMP0178,22,Female,Bachelor's,Customer Support,Junior,Delhi,0,0.5,28769,4.1,Meets Expectations,15,6.6,3,13,Low,2025-12-13
+EMP0179,36,Female,High School,Engineering,Lead,Ahmedabad,14,10.2,127251,10.1,Exceeds Expectations,36,2.8,3,5,High,2016-03-22
+EMP0180,22,Female,Master's,Operations,Junior,Pune,0,0.5,42746,17.2,Outstanding,62,5.4,2,0,Medium,2025-12-13
+EMP0181,45,Male,Bachelor's,Engineering,Manager,Chennai,23,15.2,155605,9.2,Exceeds Expectations,44,7.9,5,4,Low,2011-04-04
+EMP0182,26,Male,High School,Engineering,Mid,Pune,4,3.3,76236,2.9,Needs Improvement,20,7.4,1,3,High,2023-02-20
+EMP0183,30,Female,Bachelor's,Customer Support,Senior,Ahmedabad,6,3.8,61358,18.0,Outstanding,44,4.8,6,3,Medium,2022-08-19
+EMP0184,39,Female,Bachelor's,Engineering,Manager,Hyderabad,17,15.8,146655,9.9,Exceeds Expectations,46,5.6,4,8,Low,2010-08-22
+EMP0185,38,Male,Master's,Engineering,Manager,Pune,14,12.3,133396,5.5,Meets Expectations,30,6.3,6,3,Medium,2014-03-09
+EMP0186,22,Female,PhD,Engineering,Junior,Delhi,0,0.5,48633,10.5,Exceeds Expectations,46,7.4,3,9,High,2025-12-13
+EMP0187,53,Female,Master's,Marketing,Manager,Mumbai,28,26.3,116552,10.1,Exceeds Expectations,48,6.7,3,1,Low,2000-03-09
+EMP0188,33,Female,Bachelor's,Engineering,Mid,Delhi,8,7.2,71200,10.5,Exceeds Expectations,38,5.2,1,6,Low,2019-04-03
+EMP0189,25,Non-binary,Master's,Sales,Junior,Kolkata,3,2.8,37539,9.0,Exceeds Expectations,43,9.0,3,15,Low,2023-09-06
+EMP0190,37,Female,Bachelor's,HR,Manager,Delhi,15,8.6,107851,19.0,Outstanding,43,4.8,5,7,Medium,2017-11-02
+EMP0191,28,Female,Master's,Operations,Mid,Kolkata,3,2.5,61252,1.8,Needs Improvement,5,5.8,2,3,Medium,2023-12-16
+EMP0192,25,Male,Master's,Product,Junior,Hyderabad,1,0.8,55786,5.2,Meets Expectations,20,6.8,5,12,Low,2025-08-29
+EMP0193,43,Female,Bachelor's,Engineering,Manager,Mumbai,19,10.9,128903,19.0,Outstanding,59,8.1,8,0,Low,2015-07-17
+EMP0194,41,Male,Bachelor's,Finance,Manager,Delhi,19,10.9,140677,1.2,Needs Improvement,5,7.7,2,2,Medium,2015-07-23
+EMP0195,38,Non-binary,Master's,Operations,Senior,Ahmedabad,14,8.2,82474,4.4,Meets Expectations,14,5.1,5,9,High,2018-03-29
+EMP0196,53,Female,Bachelor's,Operations,Manager,Ahmedabad,29,22.8,108214,9.7,Exceeds Expectations,37,8.1,6,0,Low,2003-09-03
+EMP0197,36,Non-binary,Master's,HR,Manager,Delhi,14,10.2,104383,5.9,Meets Expectations,10,5.6,1,0,Low,2016-03-23
+EMP0198,28,Female,Master's,Sales,Junior,Bengaluru,3,2.2,35677,10.5,Exceeds Expectations,41,5.9,2,11,Low,2024-03-16
+EMP0199,37,Male,Bachelor's,Product,Manager,Hyderabad,12,6.1,148924,18.9,Outstanding,46,6.4,7,8,High,2020-05-16
+EMP0200,29,Male,Bachelor's,Marketing,Mid,Kolkata,4,2.1,63112,4.1,Meets Expectations,36,6.1,2,2,Low,2024-04-27
+EMP0201,22,Female,Master's,Product,Junior,Delhi,0,0.5,51367,5.6,Meets Expectations,32,7.7,4,1,Low,2025-12-13
+EMP0202,31,Female,Bachelor's,Customer Support,Senior,Ahmedabad,8,6.3,63554,2.2,Needs Improvement,6,7.4,5,6,Low,2020-03-11
+EMP0203,28,Female,Bachelor's,Sales,Mid,Kolkata,5,4.2,57420,4.5,Meets Expectations,22,5.3,3,4,Low,2022-03-30
+EMP0204,35,Male,Master's,Engineering,Senior,Ahmedabad,10,7.7,105761,10.0,Exceeds Expectations,41,5.9,4,4,Low,2018-09-27
+EMP0205,38,Female,Bachelor's,HR,Lead,Delhi,15,9.7,89223,1.7,Needs Improvement,22,8.9,5,3,Medium,2016-10-11
+EMP0206,36,Male,Master's,HR,Senior,Pune,12,7.6,63909,10.5,Exceeds Expectations,34,7.4,4,3,Medium,2018-11-26
+EMP0207,23,Female,Bachelor's,Product,Junior,Ahmedabad,1,1.0,57787,2.1,Needs Improvement,15,5.8,5,2,Medium,2025-06-23
+EMP0208,38,Female,Bachelor's,Sales,Manager,Bengaluru,15,11.5,95412,18.3,Outstanding,62,6.4,5,1,Medium,2014-12-01
+EMP0209,31,Female,Bachelor's,Operations,Mid,Mumbai,7,3.8,57316,4.6,Meets Expectations,34,5.7,4,2,Medium,2022-08-16
+EMP0210,29,Female,PhD,Customer Support,Mid,Ahmedabad,4,3.1,47681,18.6,Outstanding,61,6.2,1,6,Low,2023-05-21
+EMP0211,41,Male,Bachelor's,Operations,Manager,Mumbai,17,13.6,118953,18.5,Outstanding,51,6.5,5,0,Low,2012-11-15
+EMP0212,32,Male,Master's,Sales,Mid,Ahmedabad,7,3.8,51173,10.0,Exceeds Expectations,56,4.9,3,5,Low,2022-08-29
+EMP0213,34,Female,Master's,Sales,Senior,Pune,10,10.0,68643,9.2,Exceeds Expectations,43,5.1,6,9,Low,2016-06-21
+EMP0214,28,Male,PhD,Marketing,Mid,Pune,3,2.8,62632,10.4,Exceeds Expectations,33,7.4,4,5,Low,2023-08-31
+EMP0215,32,Male,Master's,Product,Mid,Kolkata,8,7.3,82426,9.5,Exceeds Expectations,24,4.8,3,1,Medium,2019-03-06
+EMP0216,43,Male,High School,HR,Manager,Chennai,18,10.3,105241,10.5,Exceeds Expectations,38,5.9,1,2,Low,2016-03-06
+EMP0217,44,Male,High School,Operations,Manager,Pune,21,13.2,115447,9.0,Exceeds Expectations,52,7.1,5,6,Medium,2013-04-17
+EMP0218,29,Male,Master's,Operations,Mid,Kolkata,5,4.6,54228,10.4,Exceeds Expectations,36,7.3,1,8,Medium,2021-11-10
+EMP0219,22,Male,Master's,Product,Junior,Ahmedabad,0,0.5,51167,2.6,Needs Improvement,16,5.7,2,10,Low,2025-12-13
+EMP0220,37,Male,Bachelor's,Operations,Lead,Mumbai,12,10.0,95862,9.9,Exceeds Expectations,43,6.1,6,1,High,2016-06-07
+EMP0221,43,Female,Bachelor's,Sales,Manager,Pune,18,13.3,96742,9.1,Exceeds Expectations,39,8.5,5,3,Low,2013-02-23
+EMP0222,32,Female,Bachelor's,Engineering,Senior,Kolkata,9,8.6,96795,4.0,Meets Expectations,21,7.6,7,7,Medium,2017-11-09
+EMP0223,42,Male,Master's,Operations,Lead,Ahmedabad,17,9.5,95307,4.1,Meets Expectations,20,4.3,5,3,Low,2016-12-07
+EMP0224,33,Female,PhD,Engineering,Lead,Pune,11,7.1,119250,9.1,Exceeds Expectations,46,4.1,4,9,Medium,2019-04-27
+EMP0225,42,Male,Bachelor's,Sales,Manager,Delhi,20,18.4,114720,9.5,Exceeds Expectations,53,7.3,4,14,Low,2008-01-30
+EMP0226,22,Male,Master's,Sales,Junior,Mumbai,0,0.5,41238,4.2,Meets Expectations,19,6.6,3,1,Medium,2025-12-13
+EMP0227,37,Non-binary,Bachelor's,Marketing,Lead,Bengaluru,15,14.3,87641,4.7,Meets Expectations,30,5.7,3,5,Medium,2012-02-17
+EMP0228,34,Male,Bachelor's,Marketing,Mid,Bengaluru,9,7.2,59320,5.0,Meets Expectations,37,8.5,4,0,Low,2019-04-17
+EMP0229,33,Male,Bachelor's,Marketing,Manager,Delhi,11,8.1,124733,4.0,Meets Expectations,18,5.2,7,1,Medium,2018-05-10
+EMP0230,33,Female,Bachelor's,Customer Support,Senior,Chennai,11,6.6,60415,4.4,Meets Expectations,23,3.4,7,0,High,2019-11-16
+EMP0231,33,Female,Master's,Sales,Senior,Bengaluru,10,6.4,67560,9.4,Exceeds Expectations,40,6.9,1,6,Medium,2020-01-12
+EMP0232,23,Male,Bachelor's,Engineering,Junior,Delhi,0,0.5,50331,9.7,Exceeds Expectations,38,7.5,3,1,Medium,2025-12-13
+EMP0233,43,Female,PhD,Engineering,Director,Pune,21,20.3,194078,10.5,Exceeds Expectations,40,6.4,5,2,Medium,2006-03-16
+EMP0234,26,Male,Master's,Engineering,Junior,Chennai,1,0.7,56779,9.5,Exceeds Expectations,46,8.8,3,3,Medium,2025-10-18
+EMP0235,36,Female,Bachelor's,Marketing,Lead,Chennai,13,10.8,91328,5.1,Meets Expectations,20,8.1,6,7,Low,2015-08-26
+EMP0236,28,Male,Bachelor's,Customer Support,Mid,Mumbai,6,5.8,41139,4.7,Meets Expectations,23,5.5,4,9,Low,2020-08-17
+EMP0237,34,Male,Master's,Sales,Manager,Pune,11,9.6,96952,19.0,Outstanding,55,7.2,8,0,High,2016-11-17
+EMP0238,35,Male,Bachelor's,Engineering,Senior,Pune,12,8.9,91362,4.2,Meets Expectations,11,5.5,6,2,Low,2017-07-16
+EMP0239,22,Male,PhD,Engineering,Junior,Kolkata,0,0.5,55825,5.1,Meets Expectations,30,6.2,1,2,High,2025-12-13
+EMP0240,33,Male,Bachelor's,Engineering,Senior,Pune,10,9.1,107101,5.2,Meets Expectations,36,6.1,4,0,High,2017-05-06
+EMP0241,45,Female,Bachelor's,Marketing,Director,Bengaluru,20,11.7,146789,10.5,Exceeds Expectations,26,8.6,5,17,High,2014-10-20
+EMP0242,36,Male,High School,Sales,Lead,Ahmedabad,12,9.8,81918,9.8,Exceeds Expectations,40,6.3,5,2,Medium,2016-08-20
+EMP0243,43,Male,Bachelor's,Sales,Director,Delhi,21,16.4,138354,17.3,Outstanding,45,6.9,6,9,Medium,2010-01-31
+EMP0244,38,Male,Bachelor's,Sales,Manager,Hyderabad,15,8.7,94865,10.8,Exceeds Expectations,39,5.9,5,0,Low,2017-10-03
+EMP0245,40,Female,Master's,Marketing,Lead,Bengaluru,15,12.1,105501,2.1,Needs Improvement,12,5.2,5,5,Medium,2014-05-29
+EMP0246,38,Female,Bachelor's,Product,Lead,Delhi,16,10.4,134704,9.1,Exceeds Expectations,38,8.3,4,1,Low,2016-01-15
+EMP0247,24,Male,Bachelor's,Engineering,Junior,Ahmedabad,0,0.5,55972,10.6,Exceeds Expectations,33,4.6,2,5,Low,2025-12-13
+EMP0248,39,Male,PhD,Customer Support,Lead,Pune,15,12.2,77476,17.1,Outstanding,63,9.4,3,3,Medium,2014-04-21
+EMP0249,56,Male,Master's,Sales,Manager,Ahmedabad,32,21.7,96816,10.5,Exceeds Expectations,27,9.0,4,11,Medium,2004-10-22
+EMP0250,34,Female,PhD,Sales,Manager,Chennai,10,9.4,96658,18.0,Outstanding,49,7.8,5,6,Medium,2017-01-26
+EMP0251,37,Male,PhD,Engineering,Manager,Hyderabad,14,10.1,142255,9.7,Exceeds Expectations,48,10.0,7,8,Low,2016-05-14
+EMP0252,36,Female,Master's,Finance,Manager,Delhi,14,12.8,142724,5.9,Meets Expectations,24,6.9,8,6,Medium,2013-08-31
+EMP0253,33,Male,Bachelor's,Operations,Mid,Kolkata,8,5.0,52236,9.1,Exceeds Expectations,38,4.4,1,8,Low,2021-06-29
+EMP0254,28,Female,Master's,Operations,Mid,Mumbai,4,3.4,59468,9.6,Exceeds Expectations,55,6.1,3,1,Medium,2023-01-03
+EMP0255,44,Male,Bachelor's,Product,Manager,Delhi,19,18.9,159084,10.3,Exceeds Expectations,35,8.7,5,5,Low,2007-07-21
+EMP0256,32,Female,Master's,Finance,Senior,Chennai,8,6.6,87749,5.2,Meets Expectations,31,7.6,6,7,Low,2019-10-27
+EMP0257,34,Male,PhD,HR,Manager,Chennai,11,9.0,94459,17.0,Outstanding,47,7.2,9,0,Medium,2017-06-24
+EMP0258,40,Male,Bachelor's,Marketing,Lead,Chennai,16,12.0,96433,9.1,Exceeds Expectations,36,6.2,7,7,Medium,2014-06-15
+EMP0259,33,Male,Bachelor's,Customer Support,Mid,Delhi,9,5.8,42400,4.0,Meets Expectations,19,6.1,2,9,Medium,2020-08-21
+EMP0260,29,Male,Bachelor's,Sales,Mid,Ahmedabad,5,4.9,54740,10.3,Exceeds Expectations,45,4.6,4,0,Low,2021-07-04
+EMP0261,22,Male,Bachelor's,HR,Junior,Hyderabad,0,0.5,38740,4.6,Meets Expectations,26,9.6,1,8,Low,2025-12-13
+EMP0262,33,Female,High School,HR,Mid,Kolkata,9,8.0,52546,9.6,Exceeds Expectations,30,6.6,1,4,Medium,2018-06-19
+EMP0263,37,Non-binary,PhD,Engineering,Lead,Delhi,13,7.7,114517,18.2,Outstanding,47,5.2,7,4,High,2018-09-23
+EMP0264,42,Male,PhD,Marketing,Lead,Pune,20,13.2,87603,4.5,Meets Expectations,31,5.2,4,3,Medium,2013-04-18
+EMP0265,31,Male,Master's,Finance,Senior,Mumbai,6,4.1,102196,4.2,Meets Expectations,31,6.3,6,7,High,2022-04-27
+EMP0266,38,Female,PhD,Engineering,Manager,Kolkata,14,11.9,142323,5.9,Meets Expectations,37,4.5,8,8,Medium,2014-07-13
+EMP0267,26,Male,High School,Customer Support,Mid,Chennai,4,2.8,44778,4.2,Meets Expectations,33,6.5,2,1,High,2023-09-06
+EMP0268,43,Non-binary,Bachelor's,Sales,Director,Ahmedabad,18,15.9,133889,5.7,Meets Expectations,20,6.3,5,9,Medium,2010-07-21
+EMP0269,39,Female,Bachelor's,Sales,Manager,Ahmedabad,15,13.2,109317,18.9,Outstanding,45,8.2,5,7,Low,2013-04-21
+EMP0270,31,Male,Master's,Sales,Mid,Hyderabad,6,4.2,57624,18.8,Outstanding,63,4.4,3,1,High,2022-04-08
+EMP0271,27,Male,High School,Customer Support,Mid,Bengaluru,5,2.7,47909,5.8,Meets Expectations,13,6.8,1,10,Low,2023-09-14
+EMP0272,41,Male,Bachelor's,Sales,Director,Chennai,18,13.4,124281,10.2,Exceeds Expectations,38,5.0,1,8,Medium,2013-01-08
+EMP0273,34,Female,Master's,Engineering,Senior,Mumbai,9,6.5,91968,9.3,Exceeds Expectations,37,8.6,4,2,Low,2019-11-28
+EMP0274,29,Female,Master's,Operations,Mid,Chennai,4,2.5,53656,9.7,Exceeds Expectations,38,6.8,5,5,High,2023-12-03
+EMP0275,42,Male,PhD,Sales,Lead,Ahmedabad,18,16.5,94674,9.4,Exceeds Expectations,29,7.3,2,12,Medium,2009-12-29
+EMP0276,41,Female,Bachelor's,Marketing,Manager,Hyderabad,17,14.9,109506,10.9,Exceeds Expectations,39,4.0,5,2,Medium,2011-08-10
+EMP0277,35,Female,Bachelor's,Operations,Senior,Pune,11,9.5,79259,10.7,Exceeds Expectations,41,5.5,7,7,Low,2016-12-18
+EMP0278,37,Male,Bachelor's,HR,Senior,Delhi,13,10.6,71299,17.5,Outstanding,57,5.9,3,11,Low,2015-10-28
+EMP0279,40,Female,Bachelor's,Operations,Director,Ahmedabad,15,12.7,151524,10.0,Exceeds Expectations,38,5.4,6,5,Medium,2013-10-13
+EMP0280,36,Male,Bachelor's,Marketing,Manager,Chennai,14,10.5,112806,9.5,Exceeds Expectations,27,6.8,6,2,Medium,2015-12-14
+EMP0281,33,Female,High School,Operations,Manager,Pune,10,9.3,103153,10.3,Exceeds Expectations,50,9.9,7,0,Low,2017-02-19
+EMP0282,34,Non-binary,Bachelor's,Customer Support,Lead,Chennai,12,7.5,78929,9.9,Exceeds Expectations,43,7.1,6,0,Medium,2019-01-02
+EMP0283,29,Female,Bachelor's,Product,Senior,Kolkata,6,5.1,97481,18.9,Outstanding,56,5.3,7,10,Low,2021-05-11
+EMP0284,34,Non-binary,Master's,Engineering,Senior,Delhi,9,5.6,94398,4.3,Meets Expectations,39,6.2,8,10,Low,2020-11-03
+EMP0285,46,Female,Master's,HR,Director,Hyderabad,23,15.8,132679,17.1,Outstanding,57,7.2,8,7,High,2010-08-17
+EMP0286,36,Female,Bachelor's,Marketing,Manager,Kolkata,13,7.1,109934,5.0,Meets Expectations,28,7.6,5,3,Low,2019-05-03
+EMP0287,28,Female,Master's,Sales,Mid,Bengaluru,6,4.4,51191,9.1,Exceeds Expectations,42,10.0,1,0,Low,2022-01-03
+EMP0288,36,Female,Bachelor's,Product,Senior,Bengaluru,12,10.7,117740,1.7,Needs Improvement,5,8.0,2,6,High,2015-09-25
+EMP0289,25,Male,Master's,Operations,Mid,Kolkata,2,1.2,62377,9.9,Exceeds Expectations,45,7.2,1,7,Medium,2025-03-22
+EMP0290,40,Male,PhD,Operations,Director,Hyderabad,15,13.2,143161,18.8,Outstanding,59,10.0,3,1,Low,2013-04-08
+EMP0291,46,Female,Bachelor's,Finance,Director,Chennai,23,14.4,188611,17.1,Outstanding,51,4.4,7,5,Medium,2012-01-09
+EMP0292,22,Male,Bachelor's,Marketing,Junior,Delhi,0,0.5,38397,10.4,Exceeds Expectations,19,6.8,4,3,Low,2025-12-13
+EMP0293,40,Non-binary,PhD,Marketing,Manager,Kolkata,16,10.3,114357,10.1,Exceeds Expectations,49,5.6,5,4,Low,2016-02-20
+EMP0294,40,Male,Master's,Engineering,Lead,Ahmedabad,18,9.5,108000,4.5,Meets Expectations,30,2.7,3,0,High,2016-12-18
+EMP0295,44,Male,High School,Engineering,Director,Kolkata,22,20.0,197215,9.3,Exceeds Expectations,46,7.8,4,5,Low,2006-06-19
+EMP0296,27,Male,Master's,Sales,Mid,Ahmedabad,2,1.6,59421,2.1,Needs Improvement,10,8.6,3,2,High,2024-11-10
+EMP0297,28,Male,Master's,Engineering,Mid,Mumbai,4,3.0,75263,5.3,Meets Expectations,29,7.7,3,0,Medium,2023-06-28
+EMP0298,33,Female,Bachelor's,Operations,Mid,Pune,9,6.8,61004,18.7,Outstanding,55,5.1,2,7,Low,2019-08-31
+EMP0299,43,Female,Master's,Engineering,Director,Ahmedabad,19,9.8,198881,9.3,Exceeds Expectations,47,5.9,7,8,Medium,2016-08-30
+EMP0300,26,Male,Bachelor's,Marketing,Mid,Chennai,4,3.9,62414,9.3,Exceeds Expectations,43,9.0,2,0,Low,2022-07-23
+EMP0301,40,Male,Bachelor's,Sales,Director,Bengaluru,17,15.3,124191,17.2,Outstanding,61,5.9,8,6,Medium,2011-03-08
+EMP0302,37,Male,Bachelor's,Sales,Lead,Mumbai,12,11.8,91605,5.4,Meets Expectations,26,8.5,4,5,Low,2014-08-28
+EMP0303,33,Female,Bachelor's,Sales,Mid,Kolkata,8,6.7,57358,5.6,Meets Expectations,27,6.8,1,5,Low,2019-09-30
+EMP0304,43,Male,Bachelor's,HR,Lead,Pune,21,16.5,88136,9.6,Exceeds Expectations,45,4.5,4,5,High,2009-12-16
+EMP0305,26,Male,Bachelor's,Finance,Junior,Pune,4,3.2,53262,9.2,Exceeds Expectations,29,8.0,1,4,Low,2023-03-29
+EMP0306,24,Female,Master's,Product,Mid,Mumbai,2,1.4,82967,10.3,Exceeds Expectations,36,6.3,3,5,Low,2025-01-28
+EMP0307,25,Male,High School,Customer Support,Junior,Delhi,1,1.0,33297,11.0,Exceeds Expectations,44,7.1,2,4,Low,2025-06-29
+EMP0308,32,Male,Bachelor's,Operations,Mid,Pune,9,7.8,63459,9.7,Exceeds Expectations,38,5.1,5,2,High,2018-08-20
+EMP0309,23,Female,High School,Product,Junior,Kolkata,0,0.5,56188,2.2,Needs Improvement,9,7.6,1,10,High,2025-12-13
+EMP0310,38,Non-binary,High School,Sales,Manager,Kolkata,14,7.6,95629,18.3,Outstanding,54,6.8,8,11,Low,2018-10-23
+EMP0311,44,Male,Bachelor's,Engineering,Director,Chennai,19,9.5,190633,9.4,Exceeds Expectations,48,4.0,10,5,Low,2016-12-08
+EMP0312,27,Male,Bachelor's,Sales,Junior,Hyderabad,3,2.6,41449,9.0,Exceeds Expectations,43,4.5,5,1,Low,2023-11-25
+EMP0313,22,Female,High School,Product,Junior,Kolkata,0,0.5,60924,5.3,Meets Expectations,29,7.6,1,1,Medium,2025-12-13
+EMP0314,40,Male,Bachelor's,Engineering,Director,Ahmedabad,17,14.9,169062,9.5,Exceeds Expectations,33,6.3,7,4,Low,2011-08-07
+EMP0315,48,Non-binary,Master's,Product,Lead,Mumbai,25,20.9,140704,18.3,Outstanding,51,6.9,4,0,Medium,2005-07-31
+EMP0316,40,Male,PhD,HR,Director,Chennai,18,11.4,139814,10.2,Exceeds Expectations,33,5.5,5,11,Low,2015-01-08
+EMP0317,30,Male,PhD,Product,Senior,Delhi,5,3.7,104393,9.8,Exceeds Expectations,41,6.1,7,8,Low,2022-09-20
+EMP0318,29,Male,Bachelor's,Engineering,Senior,Kolkata,6,3.2,106168,10.2,Exceeds Expectations,41,9.1,5,7,Low,2023-04-01
+EMP0319,22,Female,Master's,Operations,Junior,Bengaluru,0,0.5,43971,10.0,Exceeds Expectations,42,5.9,4,10,High,2025-12-13
+EMP0320,38,Male,Master's,Engineering,Manager,Pune,15,10.8,146755,10.0,Exceeds Expectations,35,7.8,6,2,Medium,2015-08-18
+EMP0321,31,Male,Master's,Product,Senior,Ahmedabad,8,7.8,106029,5.7,Meets Expectations,36,8.7,7,5,Medium,2018-09-07
+EMP0322,42,Female,Master's,Marketing,Manager,Bengaluru,18,11.2,105117,9.7,Exceeds Expectations,31,4.8,8,16,Low,2015-03-17
+EMP0323,43,Male,Bachelor's,Engineering,Manager,Delhi,21,18.8,151851,9.5,Exceeds Expectations,36,7.4,3,2,Low,2007-09-15
+EMP0324,46,Male,Bachelor's,Engineering,Lead,Chennai,21,16.3,129031,2.7,Needs Improvement,13,5.2,6,0,High,2010-02-24
+EMP0325,42,Male,Bachelor's,HR,Manager,Bengaluru,18,11.7,98046,5.4,Meets Expectations,28,6.2,1,4,Medium,2014-10-17
+EMP0326,26,Male,Bachelor's,Sales,Junior,Kolkata,1,0.6,36417,9.2,Exceeds Expectations,40,9.1,1,2,Medium,2025-11-14
+EMP0327,35,Non-binary,Bachelor's,HR,Lead,Delhi,10,6.3,80055,5.1,Meets Expectations,12,5.7,8,2,Low,2020-02-12
+EMP0328,28,Male,Bachelor's,Sales,Mid,Chennai,4,3.1,55625,9.3,Exceeds Expectations,27,3.7,4,9,Low,2023-05-16
+EMP0329,22,Male,Master's,Sales,Junior,Hyderabad,0,0.5,39080,10.0,Exceeds Expectations,40,6.4,3,12,Low,2025-12-13
+EMP0330,34,Male,Master's,Engineering,Manager,Kolkata,12,9.0,139417,10.6,Exceeds Expectations,38,6.8,5,3,Low,2017-05-29
+EMP0331,34,Female,PhD,Customer Support,Senior,Delhi,10,9.4,65435,10.5,Exceeds Expectations,33,7.6,7,1,Medium,2017-01-18
+EMP0332,43,Male,Bachelor's,Marketing,Lead,Pune,21,14.0,102170,9.4,Exceeds Expectations,39,8.3,8,4,Low,2012-06-15
+EMP0333,28,Male,Bachelor's,HR,Mid,Kolkata,5,4.4,53536,19.0,Outstanding,54,4.5,3,4,Low,2022-02-04
+EMP0334,44,Male,Master's,Product,Director,Mumbai,21,21.0,195018,9.4,Exceeds Expectations,37,8.5,7,0,Medium,2005-06-29
+EMP0335,24,Male,Master's,Marketing,Junior,Kolkata,0,0.5,43735,9.8,Exceeds Expectations,28,4.3,3,0,Low,2025-12-13
+EMP0336,33,Male,Bachelor's,Sales,Manager,Kolkata,10,9.0,107879,4.1,Meets Expectations,23,6.5,9,6,High,2017-06-07
+EMP0337,38,Male,Bachelor's,Marketing,Manager,Kolkata,16,14.1,114480,18.3,Outstanding,66,8.5,4,0,Low,2012-05-23
+EMP0338,47,Female,Master's,Customer Support,Lead,Bengaluru,23,20.2,77621,5.8,Meets Expectations,27,6.8,8,11,Medium,2006-03-28
+EMP0339,49,Female,Bachelor's,Engineering,Director,Kolkata,26,18.0,180258,10.2,Exceeds Expectations,48,9.0,3,2,Medium,2008-06-10
+EMP0340,37,Male,Bachelor's,Engineering,Lead,Hyderabad,14,8.3,118196,4.8,Meets Expectations,25,7.9,5,5,Medium,2018-02-20
+EMP0341,39,Male,Bachelor's,Finance,Lead,Mumbai,14,11.5,110456,5.1,Meets Expectations,33,8.9,4,14,Medium,2015-01-01
+EMP0342,40,Female,Master's,Engineering,Manager,Pune,15,12.0,133691,10.6,Exceeds Expectations,31,7.6,3,8,Low,2014-06-29
+EMP0343,40,Male,Bachelor's,Marketing,Manager,Ahmedabad,17,9.8,120536,9.5,Exceeds Expectations,46,7.6,5,8,Medium,2016-09-04
+EMP0344,23,Female,Master's,Engineering,Junior,Delhi,1,0.5,56481,18.8,Outstanding,57,4.2,4,0,Medium,2025-12-06
+EMP0345,32,Female,Bachelor's,HR,Manager,Kolkata,10,8.7,97543,5.9,Meets Expectations,30,5.5,7,6,Low,2017-09-18
+EMP0346,42,Female,Bachelor's,Engineering,Manager,Mumbai,18,16.3,156718,17.0,Outstanding,64,5.3,5,0,Low,2010-03-15
+EMP0347,44,Male,Bachelor's,Marketing,Manager,Chennai,20,10.2,102912,17.3,Outstanding,50,6.1,3,2,Low,2016-04-19
+EMP0348,43,Female,Bachelor's,Engineering,Lead,Pune,18,16.8,122868,6.0,Meets Expectations,41,8.0,9,11,Medium,2009-09-06
+EMP0349,32,Non-binary,Bachelor's,Marketing,Senior,Kolkata,9,8.4,75142,10.2,Exceeds Expectations,52,9.0,3,12,Low,2018-01-18
+EMP0350,23,Female,Master's,Customer Support,Junior,Chennai,0,0.5,29683,17.9,Outstanding,63,7.3,3,2,Medium,2025-12-13
+EMP0351,44,Male,Bachelor's,Finance,Lead,Bengaluru,21,11.1,103265,9.1,Exceeds Expectations,49,6.8,6,7,Medium,2015-05-22
+EMP0352,35,Male,Bachelor's,Marketing,Lead,Delhi,12,7.1,89399,10.3,Exceeds Expectations,49,9.0,9,3,Medium,2019-05-19
+EMP0353,32,Male,Bachelor's,Product,Mid,Chennai,7,5.9,82966,5.9,Meets Expectations,27,3.5,3,0,High,2020-07-21
+EMP0354,40,Male,High School,Engineering,Lead,Delhi,18,17.3,111688,4.7,Meets Expectations,11,7.3,9,12,Medium,2009-03-03
+EMP0355,28,Male,Bachelor's,Finance,Mid,Ahmedabad,3,2.4,71628,2.4,Needs Improvement,13,7.7,3,0,Low,2024-01-21
+EMP0356,35,Male,Bachelor's,Operations,Senior,Chennai,11,11.0,82018,9.9,Exceeds Expectations,47,5.6,6,6,Medium,2015-06-22
+EMP0357,30,Female,Bachelor's,Operations,Mid,Bengaluru,6,3.9,56793,9.8,Exceeds Expectations,38,7.6,5,6,High,2022-07-14
+EMP0358,37,Female,Master's,HR,Lead,Ahmedabad,14,7.7,78696,18.9,Outstanding,41,6.2,5,3,Low,2018-10-01
+EMP0359,22,Female,Bachelor's,Customer Support,Junior,Mumbai,0,0.5,29655,4.7,Meets Expectations,21,4.6,2,7,Low,2025-12-13
+EMP0360,43,Male,PhD,Customer Support,Lead,Hyderabad,21,12.0,65700,9.3,Exceeds Expectations,44,5.7,5,8,Medium,2014-06-01
+EMP0361,34,Female,Bachelor's,Customer Support,Manager,Delhi,10,7.4,89034,17.6,Outstanding,48,4.9,4,6,Medium,2019-01-23
+EMP0362,43,Female,Bachelor's,HR,Manager,Delhi,18,13.1,94327,17.1,Outstanding,48,6.5,4,8,Low,2013-04-28
+EMP0363,25,Female,PhD,Sales,Junior,Bengaluru,3,2.5,37322,18.5,Outstanding,36,6.8,3,5,Low,2023-12-15
+EMP0364,26,Male,Master's,Engineering,Junior,Delhi,1,0.9,51150,5.7,Meets Expectations,24,4.4,1,0,Medium,2025-07-31
+EMP0365,42,Female,Master's,Customer Support,Lead,Ahmedabad,19,14.4,66574,10.5,Exceeds Expectations,37,5.4,6,11,Medium,2012-01-29
+EMP0366,45,Male,Master's,Sales,Manager,Bengaluru,20,15.5,104283,17.3,Outstanding,45,7.5,3,10,Medium,2010-12-07
+EMP0367,24,Male,Bachelor's,Customer Support,Junior,Mumbai,1,1.0,33731,18.1,Outstanding,57,2.6,5,3,High,2025-07-01
+EMP0368,49,Non-binary,Master's,Engineering,Director,Pune,26,17.8,174112,18.7,Outstanding,64,5.7,4,5,Low,2008-09-07
+EMP0369,30,Female,Bachelor's,Product,Senior,Pune,8,6.1,97745,5.2,Meets Expectations,28,6.7,8,0,Medium,2020-05-13
+EMP0370,39,Male,Bachelor's,HR,Lead,Mumbai,16,9.2,88068,9.2,Exceeds Expectations,50,7.5,4,0,Medium,2017-03-29
+EMP0371,41,Female,Bachelor's,Engineering,Lead,Ahmedabad,19,17.0,130671,18.2,Outstanding,54,7.6,7,5,Low,2009-06-30
+EMP0372,42,Male,Master's,Operations,Director,Delhi,19,17.4,142969,18.0,Outstanding,50,8.6,3,2,Low,2009-02-05
+EMP0373,41,Male,Master's,Sales,Lead,Delhi,18,11.5,92814,9.7,Exceeds Expectations,41,7.0,4,1,Medium,2014-12-14
+EMP0374,40,Male,High School,Operations,Lead,Bengaluru,15,9.6,96968,10.6,Exceeds Expectations,41,5.2,3,3,Low,2016-11-06
+EMP0375,46,Female,High School,Sales,Director,Pune,22,20.4,141666,18.5,Outstanding,50,6.9,3,0,Low,2006-01-16
+EMP0376,26,Male,Bachelor's,Engineering,Junior,Bengaluru,2,1.3,52759,4.5,Meets Expectations,19,7.6,3,7,Low,2025-02-08
+EMP0377,47,Female,Master's,Marketing,Lead,Delhi,24,18.1,92076,9.7,Exceeds Expectations,47,8.6,7,11,Low,2008-05-21
+EMP0378,33,Male,Bachelor's,Engineering,Manager,Delhi,11,8.9,128543,9.9,Exceeds Expectations,47,8.1,5,2,Low,2017-07-13
+EMP0379,28,Female,Bachelor's,Sales,Mid,Bengaluru,3,1.7,55451,4.5,Meets Expectations,14,4.4,4,4,High,2024-09-14
+EMP0380,27,Male,Bachelor's,Sales,Junior,Bengaluru,3,1.9,42104,10.5,Exceeds Expectations,40,2.0,2,13,High,2024-07-31
+EMP0381,38,Female,High School,Sales,Senior,Chennai,14,13.1,71194,10.7,Exceeds Expectations,52,6.2,7,10,Low,2013-05-28
+EMP0382,27,Female,Master's,Marketing,Mid,Hyderabad,4,3.4,64746,4.4,Meets Expectations,22,7.4,2,1,Low,2023-01-26
+EMP0383,28,Female,PhD,Finance,Senior,Pune,6,3.4,100595,4.3,Meets Expectations,9,6.4,6,0,High,2023-02-06
+EMP0384,36,Male,Master's,HR,Manager,Ahmedabad,12,8.1,97492,18.9,Outstanding,62,6.7,8,8,Low,2018-05-23
+EMP0385,37,Male,High School,Engineering,Manager,Mumbai,13,12.6,148191,10.6,Exceeds Expectations,50,8.6,5,0,Low,2013-10-31
+EMP0386,32,Female,Bachelor's,Operations,Mid,Kolkata,9,8.9,58891,9.1,Exceeds Expectations,31,6.4,3,11,Medium,2017-07-17
+EMP0387,38,Male,Bachelor's,Sales,Manager,Hyderabad,13,10.1,112297,5.6,Meets Expectations,41,7.5,5,8,Low,2016-04-22
+EMP0388,22,Female,Master's,Finance,Junior,Bengaluru,0,0.5,53603,4.9,Meets Expectations,9,5.2,2,5,Low,2025-12-13
+EMP0389,39,Male,Bachelor's,Product,Lead,Kolkata,17,14.8,118729,9.1,Exceeds Expectations,29,7.5,5,6,Low,2011-08-17
+EMP0390,38,Female,Bachelor's,Finance,Manager,Mumbai,15,11.1,125260,17.8,Outstanding,54,5.2,7,3,Low,2015-05-05
+EMP0391,38,Female,Master's,Product,Senior,Chennai,14,7.1,114080,4.8,Meets Expectations,28,5.2,4,2,Medium,2019-05-04
+EMP0392,36,Female,Master's,Sales,Senior,Mumbai,13,7.5,67309,5.1,Meets Expectations,5,5.5,6,5,Medium,2018-11-28
+EMP0393,32,Non-binary,Master's,Sales,Senior,Ahmedabad,7,3.7,70376,4.5,Meets Expectations,26,8.8,8,5,Low,2022-10-19
+EMP0394,45,Male,Bachelor's,HR,Director,Bengaluru,21,16.9,127483,9.2,Exceeds Expectations,43,7.1,4,0,Low,2009-07-15
+EMP0395,26,Male,Master's,Operations,Junior,Mumbai,3,1.9,40906,10.8,Exceeds Expectations,25,5.1,2,2,Low,2024-07-08
+EMP0396,35,Female,Master's,Engineering,Senior,Kolkata,10,7.5,99613,5.9,Meets Expectations,12,7.0,5,6,High,2018-12-11
+EMP0397,36,Female,Bachelor's,Sales,Lead,Bengaluru,14,7.3,84228,17.9,Outstanding,60,6.1,5,2,Low,2019-02-26
+EMP0398,45,Non-binary,PhD,Customer Support,Director,Bengaluru,22,20.3,104544,18.8,Outstanding,56,8.4,3,0,Medium,2006-03-04
+EMP0399,40,Male,Bachelor's,Sales,Lead,Pune,15,9.1,88835,10.7,Exceeds Expectations,36,7.2,6,3,Low,2017-05-05
+EMP0400,42,Male,Bachelor's,Finance,Director,Ahmedabad,18,15.6,191742,18.6,Outstanding,54,7.1,3,10,Medium,2010-11-27
+EMP0401,33,Female,Bachelor's,HR,Mid,Kolkata,8,8.0,53241,9.9,Exceeds Expectations,44,8.7,2,4,Low,2018-06-19
+EMP0402,24,Male,Bachelor's,Operations,Junior,Kolkata,0,0.5,44160,9.8,Exceeds Expectations,43,4.8,1,6,Medium,2025-12-13
+EMP0403,32,Female,Bachelor's,Engineering,Senior,Ahmedabad,7,5.9,100080,17.1,Outstanding,52,7.5,8,8,Low,2020-07-15
+EMP0404,30,Male,Bachelor's,Sales,Senior,Kolkata,6,3.1,75771,5.7,Meets Expectations,21,5.6,4,3,High,2023-05-20
+EMP0405,33,Male,Bachelor's,Engineering,Senior,Kolkata,10,9.3,95452,9.5,Exceeds Expectations,45,6.3,4,4,Low,2017-03-02
+EMP0406,43,Male,Bachelor's,Product,Director,Pune,20,15.4,203534,9.5,Exceeds Expectations,42,6.4,3,8,Medium,2011-01-07
+EMP0407,33,Male,Bachelor's,Sales,Senior,Hyderabad,10,5.8,69712,9.5,Exceeds Expectations,46,6.2,4,1,Low,2020-08-20
+EMP0408,26,Male,Bachelor's,Engineering,Junior,Bengaluru,1,0.7,57019,9.1,Exceeds Expectations,39,5.2,1,7,High,2025-10-12
+EMP0409,22,Male,Bachelor's,Sales,Junior,Bengaluru,0,0.5,38379,2.8,Needs Improvement,12,7.3,1,12,High,2025-12-13
+EMP0410,27,Female,Master's,Sales,Senior,Hyderabad,5,3.5,69041,4.1,Meets Expectations,18,4.5,6,3,Low,2022-12-06
+EMP0411,47,Male,Bachelor's,Sales,Lead,Chennai,25,14.0,83538,18.8,Outstanding,48,4.6,6,0,Low,2012-06-07
+EMP0412,28,Male,Master's,Marketing,Junior,Hyderabad,4,2.8,44738,4.7,Meets Expectations,32,7.3,1,6,Medium,2023-08-29
+EMP0413,25,Male,Master's,Engineering,Junior,Hyderabad,2,1.1,47565,10.5,Exceeds Expectations,47,6.9,2,0,Low,2025-05-02
+EMP0414,26,Female,Bachelor's,Finance,Mid,Chennai,4,3.2,75125,1.7,Needs Improvement,12,3.8,1,0,High,2023-03-19
+EMP0415,44,Female,Master's,Engineering,Director,Bengaluru,21,11.9,169632,18.0,Outstanding,56,4.0,6,2,Low,2014-08-08
+EMP0416,28,Male,Bachelor's,Engineering,Mid,Kolkata,3,2.6,68102,4.2,Meets Expectations,17,5.5,2,7,Low,2023-10-21
+EMP0417,42,Male,Bachelor's,Operations,Lead,Delhi,17,11.3,86336,4.5,Meets Expectations,28,7.5,8,4,Low,2015-03-16
+EMP0418,45,Female,Master's,Finance,Manager,Ahmedabad,22,11.5,123183,10.0,Exceeds Expectations,48,7.0,8,1,Low,2014-12-18
+EMP0419,33,Male,Bachelor's,Sales,Senior,Hyderabad,8,7.4,67238,10.3,Exceeds Expectations,44,8.3,9,6,Medium,2019-02-01
+EMP0420,34,Female,Bachelor's,Product,Mid,Ahmedabad,9,8.8,74794,10.0,Exceeds Expectations,48,4.6,5,11,Low,2017-08-11
+EMP0421,22,Male,Bachelor's,Sales,Junior,Mumbai,0,0.5,41295,19.0,Outstanding,63,6.7,4,4,Medium,2025-12-13
+EMP0422,40,Non-binary,Bachelor's,Engineering,Director,Hyderabad,15,14.6,198457,5.3,Meets Expectations,34,8.2,4,1,Low,2011-11-13
+EMP0423,44,Female,PhD,Sales,Manager,Mumbai,20,18.4,94937,17.6,Outstanding,68,7.4,5,6,Medium,2008-02-02
+EMP0424,22,Male,PhD,Product,Junior,Delhi,0,0.5,54902,4.0,Meets Expectations,32,7.6,1,0,Medium,2025-12-13
+EMP0425,44,Female,PhD,Customer Support,Manager,Mumbai,20,18.1,91033,11.0,Exceeds Expectations,41,6.7,9,8,Medium,2008-05-04
+EMP0426,26,Female,Master's,Engineering,Mid,Ahmedabad,2,1.1,71104,5.7,Meets Expectations,22,5.6,1,10,Low,2025-05-09
+EMP0427,30,Female,High School,Engineering,Mid,Ahmedabad,6,4.8,72274,18.5,Outstanding,63,8.2,1,4,Low,2021-09-04
+EMP0428,46,Female,PhD,Engineering,Lead,Pune,24,21.0,121883,5.5,Meets Expectations,33,8.1,8,4,Medium,2005-06-03
+EMP0429,25,Male,Bachelor's,Engineering,Junior,Pune,0,0.5,55308,18.1,Outstanding,58,6.4,1,0,Low,2025-12-13
+EMP0430,29,Male,Bachelor's,Product,Mid,Chennai,6,4.6,73728,18.1,Outstanding,75,5.5,1,5,Medium,2021-10-30
+EMP0431,40,Female,Bachelor's,Marketing,Lead,Pune,16,11.2,104304,17.3,Outstanding,44,3.9,9,5,High,2015-04-07
+EMP0432,43,Female,Bachelor's,Product,Manager,Delhi,19,13.0,161421,17.4,Outstanding,67,7.4,10,2,Low,2013-06-29
+EMP0433,39,Male,Master's,Engineering,Director,Kolkata,15,14.4,204059,18.4,Outstanding,69,9.1,7,5,Low,2012-01-11
+EMP0434,36,Male,Master's,Engineering,Lead,Hyderabad,13,12.8,117894,4.7,Meets Expectations,26,5.0,5,2,Low,2013-08-28
+EMP0435,24,Male,Bachelor's,Sales,Junior,Pune,1,0.5,38494,4.9,Meets Expectations,25,7.0,5,4,High,2025-12-13
+EMP0436,46,Female,Master's,Engineering,Manager,Pune,23,13.2,130001,10.2,Exceeds Expectations,43,6.7,4,14,Low,2013-03-20
+EMP0437,22,Male,Bachelor's,Engineering,Junior,Mumbai,0,0.5,48956,1.1,Needs Improvement,6,6.2,1,5,High,2025-12-13
+EMP0438,40,Male,Bachelor's,Marketing,Manager,Kolkata,17,15.3,122479,10.1,Exceeds Expectations,25,7.9,6,1,Medium,2011-02-19
+EMP0439,33,Female,Master's,Operations,Mid,Hyderabad,8,5.5,62393,1.6,Needs Improvement,21,8.1,3,5,High,2020-12-19
+EMP0440,53,Male,PhD,Sales,Manager,Bengaluru,28,25.6,106310,18.9,Outstanding,73,5.9,7,2,Low,2000-11-12
+EMP0441,38,Female,PhD,Engineering,Lead,Pune,14,11.3,131895,9.0,Exceeds Expectations,19,7.1,7,3,Low,2015-02-18
+EMP0442,32,Female,Bachelor's,Engineering,Senior,Kolkata,10,8.2,96801,5.2,Meets Expectations,23,4.9,5,2,Low,2018-03-27
+EMP0443,33,Female,Master's,Engineering,Lead,Chennai,11,7.9,129732,5.0,Meets Expectations,31,5.9,4,6,Low,2018-07-12
+EMP0444,28,Female,Bachelor's,Marketing,Mid,Mumbai,3,2.7,60656,5.9,Meets Expectations,28,8.2,5,0,Low,2023-10-11
+EMP0445,53,Female,Bachelor's,Finance,Lead,Mumbai,28,25.5,101121,9.6,Exceeds Expectations,47,5.9,6,4,High,2000-12-28
+EMP0446,39,Male,Master's,Marketing,Manager,Ahmedabad,15,10.8,107770,9.4,Exceeds Expectations,35,6.9,5,3,Low,2015-08-23
+EMP0447,30,Male,Master's,HR,Mid,Pune,6,4.4,55689,3.0,Needs Improvement,13,5.3,4,2,High,2022-01-11
+EMP0448,57,Female,Bachelor's,Sales,Manager,Delhi,35,28.8,105709,9.2,Exceeds Expectations,41,4.5,7,3,Low,1997-09-02
+EMP0449,34,Female,PhD,Sales,Lead,Hyderabad,11,5.8,92518,17.1,Outstanding,54,5.1,8,6,Medium,2020-08-17
+EMP0450,42,Female,Master's,Marketing,Manager,Ahmedabad,19,9.5,111312,4.8,Meets Expectations,18,6.7,8,9,Low,2016-11-30
+EMP0451,22,Female,High School,Marketing,Junior,Delhi,0,0.5,42668,4.1,Meets Expectations,22,7.3,1,5,Medium,2025-12-13
+EMP0452,34,Non-binary,PhD,Engineering,Senior,Hyderabad,11,8.1,107274,10.6,Exceeds Expectations,44,9.4,3,1,High,2018-05-05
+EMP0453,35,Non-binary,Master's,Marketing,Senior,Chennai,10,8.1,80835,10.5,Exceeds Expectations,40,8.5,4,7,Medium,2018-05-24
+EMP0454,41,Female,Bachelor's,Engineering,Manager,Chennai,19,10.1,151979,17.8,Outstanding,57,6.9,6,1,Low,2016-05-22
+EMP0455,22,Female,Master's,Operations,Junior,Bengaluru,0,0.5,41156,4.9,Meets Expectations,33,6.7,3,2,Low,2025-12-13
+EMP0456,48,Female,PhD,Finance,Manager,Bengaluru,26,21.7,146074,4.7,Meets Expectations,20,4.7,4,0,Low,2004-10-06
+EMP0457,46,Male,Bachelor's,HR,Manager,Kolkata,24,14.7,101880,9.1,Exceeds Expectations,54,5.6,5,0,Low,2011-10-07
+EMP0458,22,Male,Master's,Engineering,Junior,Kolkata,0,0.5,49992,2.0,Needs Improvement,19,9.2,5,7,High,2025-12-13
+EMP0459,31,Male,Master's,Sales,Senior,Chennai,9,5.9,67729,1.5,Needs Improvement,10,5.1,7,7,High,2020-07-08
+EMP0460,33,Male,Bachelor's,Sales,Manager,Bengaluru,10,5.9,94550,5.3,Meets Expectations,30,6.7,5,1,Low,2020-07-31
+EMP0461,22,Female,Bachelor's,Operations,Junior,Kolkata,0,0.5,38599,9.6,Exceeds Expectations,49,4.5,3,8,Low,2025-12-13
+EMP0462,27,Female,Bachelor's,Marketing,Senior,Ahmedabad,5,4.8,86024,17.5,Outstanding,67,5.8,6,0,Medium,2021-09-02
+EMP0463,29,Male,Bachelor's,HR,Mid,Kolkata,6,3.2,51334,18.4,Outstanding,49,8.9,2,11,Medium,2023-04-02
+EMP0464,38,Male,Master's,Engineering,Lead,Mumbai,15,10.5,120433,10.6,Exceeds Expectations,34,5.1,8,10,High,2015-12-15
+EMP0465,53,Male,Master's,Operations,Manager,Kolkata,30,17.0,118705,4.1,Meets Expectations,13,5.2,3,7,Low,2009-06-20
+EMP0466,43,Female,Bachelor's,Sales,Manager,Ahmedabad,20,18.6,99404,9.5,Exceeds Expectations,36,6.0,6,13,Low,2007-11-15
+EMP0467,41,Female,Master's,Customer Support,Lead,Chennai,18,16.2,74598,1.7,Needs Improvement,21,6.8,5,7,High,2010-03-24
+EMP0468,29,Male,Bachelor's,Operations,Senior,Hyderabad,7,5.9,82463,4.4,Meets Expectations,17,6.1,9,7,Low,2020-08-08
+EMP0469,22,Female,Master's,Engineering,Junior,Mumbai,0,0.5,49419,10.8,Exceeds Expectations,40,8.1,3,0,Low,2025-12-13
+EMP0470,33,Female,Bachelor's,Engineering,Senior,Chennai,8,7.6,109537,10.9,Exceeds Expectations,50,5.5,6,3,Low,2018-11-13
+EMP0471,22,Female,Bachelor's,Customer Support,Junior,Hyderabad,0,0.5,34040,10.1,Exceeds Expectations,30,7.7,2,2,Medium,2025-12-13
+EMP0472,55,Male,Bachelor's,Customer Support,Manager,Pune,33,18.9,91633,10.4,Exceeds Expectations,43,7.3,6,6,Low,2007-07-18
+EMP0473,35,Male,Bachelor's,Operations,Lead,Chennai,10,5.3,87812,18.4,Outstanding,38,5.3,4,0,Low,2021-02-18
+EMP0474,34,Female,Bachelor's,Operations,Lead,Delhi,10,5.7,97473,5.4,Meets Expectations,31,5.9,7,9,Low,2020-10-17
+EMP0475,39,Female,Bachelor's,Customer Support,Manager,Pune,16,9.6,82202,18.3,Outstanding,52,6.4,7,4,Medium,2016-11-24
+EMP0476,42,Male,Bachelor's,Product,Manager,Kolkata,18,13.1,158699,10.4,Exceeds Expectations,59,6.9,6,6,High,2013-04-23
+EMP0477,44,Male,Master's,Customer Support,Director,Ahmedabad,20,16.1,104444,9.1,Exceeds Expectations,48,5.3,3,3,Medium,2010-05-05
+EMP0478,25,Female,Master's,Customer Support,Junior,Delhi,1,0.6,32628,5.6,Meets Expectations,13,7.7,3,4,Low,2025-10-29
+EMP0479,26,Female,Bachelor's,Operations,Mid,Delhi,3,1.8,62773,17.1,Outstanding,52,6.8,2,0,Medium,2024-09-10
+EMP0480,24,Male,Master's,Sales,Junior,Kolkata,0,0.5,38559,9.8,Exceeds Expectations,38,6.3,5,0,Low,2025-12-13
+EMP0481,30,Male,Master's,Sales,Mid,Ahmedabad,5,3.2,58885,9.6,Exceeds Expectations,44,5.2,4,6,Medium,2023-04-05
+EMP0482,41,Male,Bachelor's,Finance,Director,Bengaluru,19,10.0,172734,9.4,Exceeds Expectations,38,7.4,3,3,Low,2016-06-08
+EMP0483,38,Female,Bachelor's,Engineering,Senior,Hyderabad,14,12.1,106370,17.6,Outstanding,60,7.4,7,6,High,2014-05-26
+EMP0484,27,Male,Master's,Product,Senior,Delhi,5,4.3,104734,10.6,Exceeds Expectations,51,4.3,5,4,Medium,2022-02-26
+EMP0485,29,Female,High School,Engineering,Mid,Chennai,5,4.2,79726,9.1,Exceeds Expectations,24,7.0,3,6,Medium,2022-04-10
+EMP0486,31,Female,Master's,Engineering,Senior,Delhi,7,7.0,100910,9.0,Exceeds Expectations,41,4.1,8,1,Low,2019-06-26
+EMP0487,23,Male,High School,Product,Junior,Hyderabad,0,0.5,50604,9.4,Exceeds Expectations,35,6.7,1,0,High,2025-12-13
+EMP0488,34,Female,Bachelor's,Customer Support,Lead,Mumbai,11,6.1,70226,9.6,Exceeds Expectations,23,6.4,3,0,Low,2020-05-14
+EMP0489,38,Male,Bachelor's,Operations,Manager,Kolkata,15,7.7,115003,10.5,Exceeds Expectations,35,5.1,5,0,Low,2018-10-19
+EMP0490,24,Female,Bachelor's,Engineering,Junior,Pune,0,0.5,49022,4.6,Meets Expectations,37,6.6,3,4,Medium,2025-12-13
+EMP0491,28,Non-binary,Bachelor's,Engineering,Junior,Hyderabad,3,2.6,55172,18.7,Outstanding,43,9.7,2,0,Medium,2023-11-25
+EMP0492,24,Male,PhD,Engineering,Junior,Hyderabad,1,0.8,55014,9.8,Exceeds Expectations,32,7.1,1,4,Medium,2025-09-04
+EMP0493,31,Male,Master's,Engineering,Mid,Mumbai,9,6.8,80293,10.2,Exceeds Expectations,39,7.0,3,2,Medium,2019-09-09
+EMP0494,45,Female,High School,Finance,Manager,Bengaluru,20,11.9,140321,1.1,Needs Improvement,24,4.3,6,9,High,2014-07-16
+EMP0495,25,Male,Bachelor's,Marketing,Junior,Ahmedabad,0,0.5,45580,9.9,Exceeds Expectations,31,8.2,1,6,Low,2025-12-13
+EMP0496,37,Male,Bachelor's,Operations,Lead,Bengaluru,13,10.4,87927,5.6,Meets Expectations,32,4.4,8,1,Medium,2016-01-19
+EMP0497,33,Female,Bachelor's,Engineering,Senior,Bengaluru,10,7.1,100693,9.1,Exceeds Expectations,28,7.0,5,0,Low,2019-05-23
+EMP0498,24,Female,Master's,Finance,Junior,Hyderabad,1,0.6,47197,4.3,Meets Expectations,26,5.6,2,2,Low,2025-10-30
+EMP0499,30,Female,PhD,Engineering,Mid,Ahmedabad,8,7.2,80233,2.1,Needs Improvement,12,4.3,1,2,High,2019-03-17
+EMP0500,32,Female,Master's,Product,Senior,Delhi,9,8.5,101645,9.4,Exceeds Expectations,42,9.0,10,11,Low,2017-12-22
+EMP0501,26,Female,Master's,Operations,Mid,Ahmedabad,4,3.2,53532,4.6,Meets Expectations,13,6.5,2,4,Low,2023-04-15
+EMP0502,35,Male,High School,Engineering,Senior,Chennai,11,10.6,100541,10.9,Exceeds Expectations,45,5.3,4,0,Low,2015-11-26
+EMP0503,30,Female,Master's,Engineering,Senior,Mumbai,7,5.0,109698,10.6,Exceeds Expectations,16,3.8,8,6,Medium,2021-06-12
+EMP0504,27,Male,Master's,Sales,Mid,Bengaluru,4,3.6,53495,4.1,Meets Expectations,36,7.6,4,3,Low,2022-11-04
+EMP0505,48,Male,Master's,Marketing,Manager,Ahmedabad,25,18.5,115902,9.2,Exceeds Expectations,32,9.9,3,2,Medium,2007-12-17
+EMP0506,40,Female,High School,Engineering,Lead,Delhi,17,10.3,115005,18.0,Outstanding,54,9.0,7,4,Low,2016-02-14
+EMP0507,35,Male,Master's,HR,Lead,Pune,13,9.8,85168,17.0,Outstanding,62,8.2,4,9,Medium,2016-08-20
+EMP0508,34,Female,Bachelor's,Operations,Senior,Ahmedabad,10,7.8,74265,5.2,Meets Expectations,32,7.2,4,6,Low,2018-09-14
+EMP0509,42,Male,Master's,Sales,Director,Hyderabad,17,12.9,135253,9.2,Exceeds Expectations,46,7.1,3,4,Low,2013-07-29
+EMP0510,34,Female,High School,HR,Senior,Hyderabad,9,6.6,74633,10.7,Exceeds Expectations,26,8.8,7,3,Low,2019-10-28
+EMP0511,35,Female,Master's,Engineering,Senior,Mumbai,11,9.6,104902,17.3,Outstanding,53,7.7,5,2,Medium,2016-11-20
+EMP0512,37,Male,Bachelor's,Marketing,Senior,Ahmedabad,14,10.9,76330,4.9,Meets Expectations,24,6.1,7,6,Low,2015-07-16
+EMP0513,35,Female,Bachelor's,HR,Senior,Hyderabad,12,8.9,70652,5.8,Meets Expectations,31,7.4,8,7,Medium,2017-07-24
+EMP0514,43,Male,Bachelor's,Engineering,Manager,Ahmedabad,20,15.9,148987,2.2,Needs Improvement,15,6.7,3,7,High,2010-07-18
+EMP0515,33,Female,Master's,Engineering,Senior,Chennai,8,7.3,96787,9.8,Exceeds Expectations,60,7.1,7,2,Medium,2019-03-15
+EMP0516,29,Male,Master's,Marketing,Senior,Hyderabad,7,5.5,83564,5.8,Meets Expectations,11,5.8,5,7,Medium,2020-12-31
+EMP0517,22,Female,Bachelor's,Finance,Junior,Ahmedabad,0,0.5,52296,4.6,Meets Expectations,25,5.9,2,8,Medium,2025-12-13
+EMP0518,36,Male,Master's,Sales,Lead,Chennai,11,6.8,96315,4.1,Meets Expectations,44,7.1,4,0,Low,2019-08-27
+EMP0519,29,Male,Master's,Customer Support,Mid,Kolkata,6,4.4,47951,9.8,Exceeds Expectations,35,6.7,2,4,Low,2022-01-20
+EMP0520,45,Male,Bachelor's,Product,Manager,Hyderabad,21,19.4,140386,4.1,Meets Expectations,24,5.6,2,2,Low,2007-02-06
+EMP0521,52,Female,Bachelor's,Product,Manager,Ahmedabad,29,27.3,156675,11.0,Exceeds Expectations,28,8.3,4,0,Low,1999-02-20
+EMP0522,23,Male,Master's,Product,Junior,Kolkata,0,0.5,61264,9.9,Exceeds Expectations,42,8.0,1,8,Low,2025-12-13
+EMP0523,47,Female,Bachelor's,HR,Manager,Delhi,24,13.4,92274,4.3,Meets Expectations,24,6.2,6,1,Low,2013-02-05
+EMP0524,24,Female,Bachelor's,Finance,Junior,Kolkata,1,0.8,46547,4.0,Meets Expectations,32,5.9,3,1,Medium,2025-09-02
+EMP0525,34,Male,Bachelor's,Operations,Manager,Pune,11,5.7,114496,9.3,Exceeds Expectations,43,5.9,7,8,Low,2020-10-04
+EMP0526,40,Female,Master's,Marketing,Director,Chennai,18,10.2,154460,10.8,Exceeds Expectations,42,7.7,4,1,Low,2016-04-10
+EMP0527,41,Female,Bachelor's,Operations,Manager,Hyderabad,17,10.3,112965,11.0,Exceeds Expectations,49,5.9,6,0,Low,2016-03-06
+EMP0528,36,Non-binary,Master's,Finance,Lead,Delhi,14,8.4,111295,10.1,Exceeds Expectations,36,6.0,8,3,Low,2018-01-11
+EMP0529,45,Male,Bachelor's,Engineering,Manager,Kolkata,20,16.3,129315,19.0,Outstanding,53,2.7,4,5,High,2010-02-11
+EMP0530,37,Male,High School,Customer Support,Senior,Bengaluru,14,9.5,63804,4.7,Meets Expectations,26,7.1,6,4,Medium,2016-11-29
+EMP0531,43,Female,Bachelor's,Engineering,Manager,Chennai,18,11.2,156679,4.5,Meets Expectations,31,5.2,3,0,Low,2015-04-12
+EMP0532,22,Male,Bachelor's,Operations,Junior,Pune,0,0.5,40068,10.5,Exceeds Expectations,38,6.8,1,2,Low,2025-12-13
+EMP0533,47,Female,Master's,Customer Support,Lead,Kolkata,25,15.4,68292,10.3,Exceeds Expectations,27,7.1,4,4,Medium,2011-01-30
+EMP0534,23,Female,PhD,Sales,Junior,Kolkata,1,0.9,37729,10.3,Exceeds Expectations,40,5.5,1,6,Medium,2025-07-05
+EMP0535,48,Non-binary,High School,Operations,Lead,Chennai,26,14.7,94383,18.5,Outstanding,49,6.7,6,4,High,2011-10-04
+EMP0536,46,Male,Master's,Marketing,Manager,Pune,21,18.0,112192,10.7,Exceeds Expectations,47,6.5,6,10,Medium,2008-06-06
+EMP0537,22,Non-binary,Bachelor's,Operations,Junior,Delhi,0,0.5,40400,17.4,Outstanding,33,7.7,3,9,Low,2025-12-13
+EMP0538,38,Female,Bachelor's,Product,Manager,Mumbai,15,11.0,153753,9.4,Exceeds Expectations,25,6.7,7,3,Low,2015-06-09
+EMP0539,31,Male,Bachelor's,Finance,Mid,Delhi,6,5.5,76625,17.7,Outstanding,49,6.2,2,2,Medium,2020-12-28
+EMP0540,33,Female,Master's,Operations,Senior,Chennai,9,8.9,84425,9.4,Exceeds Expectations,54,6.0,7,1,Low,2017-07-12
+EMP0541,31,Male,Bachelor's,Operations,Senior,Delhi,7,4.5,76959,10.2,Exceeds Expectations,42,6.4,4,7,Low,2021-12-08
+EMP0542,36,Male,Bachelor's,HR,Lead,Hyderabad,13,9.0,82082,5.9,Meets Expectations,11,10.0,2,9,Low,2017-06-05
+EMP0543,35,Female,Bachelor's,Product,Senior,Mumbai,10,7.4,109021,5.6,Meets Expectations,29,6.0,6,7,Low,2019-02-04
+EMP0544,33,Female,Bachelor's,Finance,Lead,Mumbai,11,6.0,123172,5.0,Meets Expectations,25,5.6,3,4,High,2020-07-01
+EMP0545,28,Male,Bachelor's,Product,Mid,Chennai,6,4.2,85914,10.6,Exceeds Expectations,30,9.2,1,4,Medium,2022-04-10
+EMP0546,24,Male,Bachelor's,HR,Mid,Chennai,2,1.3,55231,5.5,Meets Expectations,22,6.5,2,12,Medium,2025-03-11
+EMP0547,50,Male,PhD,Product,Manager,Mumbai,25,13.8,139748,5.3,Meets Expectations,43,6.4,4,4,Medium,2012-08-30
+EMP0548,32,Female,Master's,Sales,Senior,Hyderabad,9,6.2,72333,10.6,Exceeds Expectations,35,7.3,2,1,High,2020-03-22
+EMP0549,46,Female,PhD,Operations,Lead,Delhi,23,13.7,98305,9.3,Exceeds Expectations,39,8.4,4,1,Low,2012-10-20
+EMP0550,41,Male,Bachelor's,Engineering,Manager,Bengaluru,16,15.7,146726,4.3,Meets Expectations,5,7.4,6,9,Low,2010-09-22
